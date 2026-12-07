@@ -2,7 +2,7 @@
 
 Norges Bank's NOWA, its index, the policy rate, generic yields, zero-coupon
 curve and exchange rates as an Open Meridian data plugin, in Python on the
-open-meridian SDK (0.36.0, contract 30). Its one role is `data`. It is
+open-meridian SDK (0.38.0, contract 31). Its one role is `data`. It is
 Norges Bank's data plugin in Tier 1 of the approved build order (the
 product owner, items 128, 130 and 131, 2026-11-19).
 
